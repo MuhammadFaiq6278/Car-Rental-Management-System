@@ -4,8 +4,8 @@ Car Rental Management System
 A Python-based application that simulates the operations of a car rental company.
 
 **Features**
-Vehicle inventory management
-Customer registration
+- Vehicle inventory management
+- Customer registration
 Car rental processing
 Vehicle return handling
 Transaction tracking
