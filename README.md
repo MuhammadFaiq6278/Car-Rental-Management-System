@@ -6,16 +6,16 @@ A Python-based application that simulates the operations of a car rental company
 **Features**
 - Vehicle inventory management
 - Customer registration
-Car rental processing
-Vehicle return handling
-Transaction tracking
-Revenue calculation
+- Car rental processing
+- Vehicle return handling
+- Transaction tracking
+- Revenue calculation
 
 **Technologies Used**
-Python
-Object-Oriented Programming (OOP)
-File Handling
+- Python
+- Object-Oriented Programming (OOP)
+- File Handling
 
 **Purpose**
-This project was developed as part of my software engineering studies to demonstrate programming, problem-solving, and software design skills.
+- This project was developed as part of my software engineering studies to demonstrate programming, problem-solving, and software design skills.
 
